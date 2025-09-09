@@ -187,7 +187,7 @@ fun Data( name:String , painter: Painter , color: Color){
             painter = painter,
             contentDescription = null,
             modifier = Modifier
-                .padding(8.dp)
+                .padding(4.dp)
                 .size(36.dp)
                 .rotate(180f)
                 .graphicsLayer { scaleX = -1f },
